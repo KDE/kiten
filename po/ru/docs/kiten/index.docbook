@@ -72,7 +72,7 @@
 
 <abstract>
 <para
->&kiten; &mdash; программа по изучению японского языка, разработнная &kde;.</para>
+>&kiten; &mdash; программа по изучению японского языка, разработанная &kde;.</para>
 </abstract>
 
 <!--
@@ -181,7 +181,7 @@ https://jpwhiting.blogspot.com/2011/09/improving-user-experience-in-kiten.html
 ><imagedata fileref="with_filtering.png" format="PNG"/></imageobject>
 <textobject
 ><phrase
->Поиск с фильрацией в &kiten;</phrase
+>Поиск с фильтрацией в &kiten;</phrase
 ></textobject>
 </mediaobject>
 </screenshot>
