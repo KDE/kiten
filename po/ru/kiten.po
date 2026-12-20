@@ -15,8 +15,8 @@ msgstr ""
 "Project-Id-Version: kiten\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:48+0000\n"
-"PO-Revision-Date: 2025-03-17 10:43+0300\n"
-"Last-Translator: Olesya Gerasimenko <translation-team@basealt.ru>\n"
+"PO-Revision-Date: 2026-12-19 09:16+0200\n"
+"Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -133,7 +133,7 @@ msgstr "&Порядок отображения"
 #: app/configsorting.ui:48
 #, kde-format
 msgid "Fields to Sort &By:"
-msgstr "Возможна &cортировка по:"
+msgstr "Возможна &сортировка по:"
 
 #: app/configuredialog.cpp:38
 #, kde-format
@@ -384,7 +384,7 @@ msgid ""
 "Anywhere"
 msgstr ""
 "Последний тип пользовательского поиска, 0=Точный, 1=Совпадение вначале, "
-"2=Совпадение вконце, 3=Частичное совпадение"
+"2=Совпадение в конце, 3=Частичное совпадение"
 
 #. i18n: ectx: label, entry, group (app)
 #: app/kiten.kcfg:97
@@ -558,7 +558,7 @@ msgstr "Без фильтра"
 #: app/searchstringinput.cpp:29
 #, kde-format
 msgid "Filter out rare"
-msgstr "Не искать в редко использумых"
+msgstr "Не искать в редко используемых"
 
 #: app/searchstringinput.cpp:30
 #, kde-format
@@ -1005,7 +1005,7 @@ msgstr "Закрывать программу при поиске?"
 #: radselect/radselectprefdialog.ui:24
 #, kde-format
 msgid "Close radselect when you press search"
-msgstr "Закрыть radselect, когда вы нажмете кнопку поиска"
+msgstr "Закрыть radselect, когда вы нажмёте кнопку поиска"
 
 #. i18n: ectx: property (text), widget (QLabel, resultListFontSize_label)
 #: radselect/radselectprefdialog.ui:43
