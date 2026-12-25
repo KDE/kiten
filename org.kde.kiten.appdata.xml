@@ -44,6 +44,10 @@
   <name xml:lang="sa">किटिङ्ग</name>
   <name xml:lang="sk">Kiten</name>
   <name xml:lang="sl">Kiten</name>
+  <name xml:lang="sr">Китен</name>
+  <name xml:lang="sr-Latn">Kiten</name>
+  <name xml:lang="sr-ijekavian">Китен</name>
+  <name xml:lang="sr-ijekavianlatin">Kiten</name>
   <name xml:lang="sv">Kiten</name>
   <name xml:lang="tr">Kiten</name>
   <name xml:lang="uk">Kiten</name>
@@ -85,6 +89,10 @@
   <summary xml:lang="sa">जापानी सन्दर्भ एवं अध्ययन साधन</summary>
   <summary xml:lang="sk">Japonská referencia a študijný nástroj</summary>
   <summary xml:lang="sl">Orodje za učenje japonščine</summary>
+  <summary xml:lang="sr">Приручник и алатка за учење јапанског</summary>
+  <summary xml:lang="sr-Latn">Priručnik i alatka za učenje japanskog</summary>
+  <summary xml:lang="sr-ijekavian">Приручник и алатка за учење јапанског</summary>
+  <summary xml:lang="sr-ijekavianlatin">Priručnik i alatka za učenje japanskog</summary>
   <summary xml:lang="sv">Japanskt referens- och studieverktyg</summary>
   <summary xml:lang="tr">Japonca Başvuru ve Çalışma Aracı</summary>
   <summary xml:lang="ug">ياپونچە پايدىلىنىش ۋە ئۆگىنىش قورالى</summary>
@@ -127,6 +135,10 @@
     <p xml:lang="sa">किटेन् इति जापानीदेशस्य सन्दर्भस्य अध्ययनस्य च साधनम् अस्ति । अस्मिन् आङ्ग्लभाषायाः जापानीभाषायाः, जापानीभाषायाः आङ्ग्लभाषायाः च शब्दकोशः, तथैव कान्जीभाषायाः शब्दकोशः अपि अस्ति । कान्जी शब्दकोशस्य कृते वर्णानाम् अन्वेषणार्थं बहुविधाः उपायाः समर्थिताः सन्ति ।</p>
     <p xml:lang="sk">Kiten je príručka Japončiny a študijný nástroj. Obsahuje anglicko-japonský a japonsko-anglický slovník, ako aj kandži slovník. Pre kandži slovník je viacero možnosti na hľadanie znakov.</p>
     <p xml:lang="sl">Kiten je orodje za učenje japonščine. Vsebuje angleško-japonski in japonsko-angleški slovar kot tudi slovar Kandži. Za slovar Kandži obstajajo številni načini kako poiskati znake.</p>
+    <p xml:lang="sr">Китен је приручник и алатка за учење јапанског. Садржи енглеско-јапански и јапанско-енглески речник, као и речник канђија. У речнику канђија знакови се могу тражити на више начина.</p>
+    <p xml:lang="sr-Latn">Kiten je priručnik i alatka za učenje japanskog. Sadrži englesko-japanski i japansko-engleski rečnik, kao i rečnik kanđija. U rečniku kanđija znakovi se mogu tražiti na više načina.</p>
+    <p xml:lang="sr-ijekavian">Китен је приручник и алатка за учење јапанског. Садржи енглеско-јапански и јапанско-енглески рјечник, као и рјечник канђија. У рјечнику канђија знакови се могу тражити на више начина.</p>
+    <p xml:lang="sr-ijekavianlatin">Kiten je priručnik i alatka za učenje japanskog. Sadrži englesko-japanski i japansko-engleski rječnik, kao i rječnik kanđija. U rječniku kanđija znakovi se mogu tražiti na više načina.</p>
     <p xml:lang="sv">Kiten är ett japanskt referens- och studieverktyg. Den innehåller både en engelsk-japansk och japansk-engelsk ordlista, samt ett Kanji-lexikon. Flera sätt att slå upp tecken stöds för Kanji-lexikonet.</p>
     <p xml:lang="tr">Kiten bir Japonca başvuru ve çalışma aracıdır. Kanji sözlüğünün yanı sıra İngilizceden Japoncaya ve tersine sözlükler içerir. Kanji sözlüğü için karakterlere bakmanın birçok yolu vardır.</p>
     <p xml:lang="uk">Kiten — програма-словник і програма для вивчення японської мови. Вона може працювати у режимі англо-японського та японо-англійського словника та словника кандзі. Передбачено декілька способів пошуку символів у словнику кандзі.</p>
@@ -175,6 +187,10 @@
       <caption xml:lang="sa">किटेन् इत्यनेन सह जापानी शब्दकोशस्य अभ्यासः</caption>
       <caption xml:lang="sk">Precvičovanie japonského slovníka s Kitenom</caption>
       <caption xml:lang="sl">Vadba japonskega slovarja s Kiten</caption>
+      <caption xml:lang="sr">Вежбање јапанског уз речник у Китену</caption>
+      <caption xml:lang="sr-Latn">Vežbanje japanskog uz rečnik u Kitenu</caption>
+      <caption xml:lang="sr-ijekavian">Вјежбање јапанског уз рјечник у Китену</caption>
+      <caption xml:lang="sr-ijekavianlatin">Vježbanje japanskog uz rječnik u Kitenu</caption>
       <caption xml:lang="sv">Japansk övningsordbok med Kiten</caption>
       <caption xml:lang="tr">Kiten ile Japonca sözlük pratiği</caption>
       <caption xml:lang="uk">Вивчення словника японської мови за допомогою Kiten</caption>
@@ -212,6 +228,10 @@
       <caption xml:lang="sa">कान्जी ब्राउज़र</caption>
       <caption xml:lang="sk">Prehliadač Kandži</caption>
       <caption xml:lang="sl">Kanji brskalnik</caption>
+      <caption xml:lang="sr">Прегледач канђија</caption>
+      <caption xml:lang="sr-Latn">Pregledač kanđija</caption>
+      <caption xml:lang="sr-ijekavian">Прегледач канђија</caption>
+      <caption xml:lang="sr-ijekavianlatin">Pregledač kanđija</caption>
       <caption xml:lang="sv">Kanji-bläddrare</caption>
       <caption xml:lang="tr">Kanji Tarayıcısı</caption>
       <caption xml:lang="ug">Kanji كۆرگۈ</caption>
