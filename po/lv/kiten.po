@@ -6,21 +6,22 @@
 # Einars Sprugis <einars8@gmail.com>, 2010, 2012.
 # Maris Nartiss <maris.kde@gmail.com>, 2010.
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kiten\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:48+0000\n"
-"PO-Revision-Date: 2025-03-04 16:47+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 24.12.2\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 24.12.2\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -90,7 +91,7 @@ msgstr "漢字 かな romaji"
 #: app/configsearching.ui:13 app/configuredialog.cpp:44
 #, kde-format
 msgid "Searching"
-msgstr "Meklē"
+msgstr "Meklēšana"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_initialSearch)
 #: app/configsearching.ui:27
@@ -236,7 +237,7 @@ msgstr "M&eklēt"
 #: app/kiten.cpp:164
 #, kde-format
 msgid "&Automatically Search Clipboard Selections"
-msgstr "&Automātiski meklēt starpliktuves iezīmētos"
+msgstr "&Automātiski meklēt starpliktuvē atlasīto"
 
 #: app/kiten.cpp:167
 #, kde-format
@@ -246,12 +247,12 @@ msgstr "Meklēt rezultāt&os"
 #: app/kiten.cpp:173
 #, kde-format
 msgid "Focus result view"
-msgstr "Fokusēties uz rezultātu skatu"
+msgstr "Fokusēt rezultātu skatu"
 
 #: app/kiten.cpp:178
 #, kde-format
 msgid "Go to the previous search query."
-msgstr "Iet uz iepriekšējos meklēšanas vaicājumu."
+msgstr "Iet uz iepriekšējo meklēšanas vaicājumu."
 
 #: app/kiten.cpp:180
 #, kde-format
@@ -338,7 +339,7 @@ msgstr "Vai palaižot meklēt „jiten“"
 #: app/kiten.kcfg:57
 #, kde-format
 msgid "Case sensitive searches"
-msgstr "Reģistrjutīgas meklēšanas"
+msgstr "Reģistrjutīga meklēšana"
 
 #. i18n: ectx: label, entry, group (Sorting)
 #: app/kiten.kcfg:63
@@ -365,8 +366,8 @@ msgid ""
 "0=No filter, 1=Limit search results to \"common\" entries only, 2=Separate "
 "common and uncommon entries"
 msgstr ""
-"0 = nav filtra, 1 = ierobežot meklēšanas rezultātus līdz „parastajiem“ "
-"ierakstiem, 2 = atdalīt izplatītos un retos ierakstus"
+"0 = nav filtra, 1 = rādīt tikai „izplatītos“ ierakstus, 2 = atdalīt "
+"izplatītos un retos ierakstus"
 
 #. i18n: ectx: label, entry, group (app)
 #: app/kiten.kcfg:93
@@ -386,8 +387,8 @@ msgid ""
 "4=Adverb, 5=Prefix, 6=Suffix, 7=Expression"
 msgstr ""
 "Lietotāja pēdējās meklēšanas tips: 0 = jebkāds, 1 = darbības vārds, 2 = "
-"lietvārds, 3 = īpašības vārds, 4 = apstākļa vārds, 5 = prefikss, 6 = "
-"sufikss, 7 = izteiciens"
+"lietvārds, 3 = īpašības vārds, 4 = apstākļa vārds, 5 = priedēklis, 6 = "
+"piedēklis, 7 = izteiciens"
 
 #. i18n: ectx: label, entry, group (app)
 #: app/kiten.kcfg:101
@@ -443,9 +444,9 @@ msgid ""
 "(c) 2006-2008, Joseph Kerian\n"
 "(c) 2011, Daniel E. Moctezuma"
 msgstr ""
-"(c) 2001—2004, Jason Katz-Brown\n"
-"(c) 2006—2007, Eric Kjeldergaard\n"
-"(c) 2006—2008, Joseph Kerian\n"
+"(c) 2001–2004, Jason Katz-Brown\n"
+"(c) 2006–2007, Eric Kjeldergaard\n"
+"(c) 2006–2008, Joseph Kerian\n"
 "(c) 2011, Daniel E. Moctezuma"
 
 #: app/main.cpp:43
@@ -470,10 +471,10 @@ msgid ""
 "generator.\n"
 "Also is main author of edict and kanjidic, which Kiten essentially require."
 msgstr ""
-"Sarakstīja „xjdic“, no kura „Kiten“ ir aizņēmies kodu, bet „xjdic“ — indeksa "
+"Sarakstīja „xjdic“, no kura „Kiten“ ir aizņēmies kodu, un „xjdic“ indeksa "
 "datņu ģeneratoru.\n"
-"Ir arī galvenais „edict“ un „kanjidict“ autors, kuras ir nepieciešamas "
-"„Kiten“ darbībai."
+"Ir arī galvenais „edict“ un „kanjidic“ autors, bez kurām „Kiten“ būtībā "
+"nevar darboties."
 
 #: app/main.cpp:48
 #, kde-format
@@ -532,9 +533,9 @@ msgid ""
 "KANJIDIC,\n"
 "GUI Improvements, Kanji Browser, Bug fixes, Code polishing and simplification"
 msgstr ""
-"Vārdformu vienādošanas sistēmas uzlabojumi, vārdnīcu atjauninājumi priekš "
-"EDICT un KANJIDIC,\n"
-"lietotāja saskarnes uzlabojumi, „Kanji“ pārlūks, kļūdu labojumi, koda "
+"Vārdformu vienādošanas sistēmas uzlabojumi, EDICT un KANJIDIC vārdnīcu "
+"atjauninājumi,\n"
+"lietotāja saskarnes uzlabojumi, kandži pārlūks, kļūdu labojumi, koda "
 "pieslīpēšana un vienkāršošana"
 
 #: app/searchstringinput.cpp:27
@@ -560,7 +561,7 @@ msgstr "Izplatīts/rets"
 #: app/searchstringinput.cpp:33
 #, kde-format
 msgid "Match Type"
-msgstr "Atbilstību tips"
+msgstr "Atbilstības tips"
 
 #: app/searchstringinput.cpp:34
 #, kde-format
@@ -615,7 +616,7 @@ msgstr "Apstākļa vārds"
 #: app/searchstringinput.cpp:46
 #, kde-format
 msgid "Prefix"
-msgstr "Prefikss"
+msgstr "Priedēklis"
 
 #: app/searchstringinput.cpp:47
 #, kde-format
@@ -630,7 +631,7 @@ msgstr "Izteiciens"
 #: app/searchstringinput.cpp:57
 #, kde-format
 msgid "Focus input field"
-msgstr "Fokusēties uz ievades lauku"
+msgstr "Fokusēt ievades lauku"
 
 #: app/searchstringinput.cpp:60
 #, kde-format
@@ -641,9 +642,9 @@ msgstr "Meklēšanas josla"
 #, kde-format
 msgid "%1 kanji found"
 msgid_plural "%1 kanji found"
-msgstr[0] "atrasts %1 kandži"
-msgstr[1] "atrasti %1 kandži"
-msgstr[2] "atrasts %1 kandži"
+msgstr[0] "Atrasts %1 kandži"
+msgstr[1] "Atrasti %1 kandži"
+msgstr[2] "Atrasts %1 kandži"
 
 #: kanjibrowser/kanjibrowserview.cpp:197
 #, kde-format
@@ -653,7 +654,7 @@ msgstr "Par „%1“"
 #: kanjibrowser/kanjibrowserview.cpp:198
 #, kde-format
 msgid "Copy %1 to clipboard"
-msgstr "Kopēt %1 starpliktuvi"
+msgstr "Kopēt %1 starpliktuvē"
 
 #: kanjibrowser/kanjibrowserview.cpp:211
 #, kde-format
@@ -737,7 +738,7 @@ msgstr "Vārdos: "
 #: kanjibrowser/kanjibrowserview.cpp:325 lib/DictKanjidic/entrykanjidic.cpp:153
 #, kde-format
 msgid "As radical: "
-msgstr "Kā sakni: "
+msgstr "Kā sakne: "
 
 #: kanjibrowser/kanjibrowserview.cpp:332
 #, kde-format
@@ -920,7 +921,7 @@ msgstr "Izvēlētās saknes: "
 #: radselect/main.cpp:26
 #, kde-format
 msgid "A KDE Application"
-msgstr "KDE programma"
+msgstr "KDE lietotne"
 
 #: radselect/main.cpp:28
 #, kde-format
@@ -1008,7 +1009,7 @@ msgstr "Meklēšanas rezultātu fonts:"
 #: radselect/radselectprefdialog.ui:49 radselect/radselectprefdialog.ui:62
 #, kde-format
 msgid "Use this to adjust the result list font"
-msgstr "Lietojiet šo, lai pielāgotu pogas fontu"
+msgstr "Lietojiet šo, lai pielāgotu rezultātu saraksta fontu"
 
 #. i18n: ectx: property (sampleText), widget (KFontRequester, kcfg_resultListFont)
 #. i18n: ectx: property (sampleText), widget (KFontRequester, kcfg_font)
@@ -1030,7 +1031,7 @@ msgid ""
 "radkfile), this file is required for this app to function."
 msgstr ""
 "Kandži sakņu informācija, šķiet, nav instalēta (datne „kiten/radkfile“), šī "
-"datne ir nepieciešama šīs programmas funkcionēšanai."
+"datne ir nepieciešama šīs lietotnes funkcionēšanai."
 
 #: radselect/radselectview.cpp:45
 #, kde-format
@@ -1038,8 +1039,8 @@ msgid ""
 "Kanji dictionary does not seem to be installed (file kiten/kanjidic), stroke "
 "count information will be unavailable."
 msgstr ""
-"Izskatās, ka kandži vārdnīca nav instalēt (datne „kiten/kanjidic“), vilcienu "
-"skaita informācija nebūs pieejama"
+"Izskatās, ka kandži vārdnīca nav instalēta (datne „kiten/kanjidic“), "
+"vilcienu skaita informācija nebūs pieejama."
 
 #: radselect/radselectview.cpp:61
 #, kde-format
@@ -1057,7 +1058,7 @@ msgstr "Maks."
 #, kde-format
 msgctxt "@item:inlist all matches should be found"
 msgid "(ALL)"
-msgstr "(VISUS)"
+msgstr "(VISI)"
 
 #~ msgid ""
 #~ "Romaji information file not installed, so Romaji conversion cannot be "
@@ -1085,11 +1086,6 @@ msgstr "(VISUS)"
 #~ msgstr "Mācīties"
 
 #, fuzzy
-#~| msgid ""
-#~| "Learn mode is disabled in this version of kiten. There are several "
-#~| "excellent open source flashcard programs available, such as Parley in "
-#~| "kde-edu (and probably in your distro's repositories), and the anki "
-#~| "project (http://www.ichi2.net/anki)"
 #~ msgid ""
 #~ "Learn mode is disabled in this version of kiten. There are several "
 #~ "excellent open source flashcard programs available, such as <a href="
