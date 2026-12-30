@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: kdeedu-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:48+0000\n"
-"PO-Revision-Date: 2026-12-05 21:35+0300\n"
+"PO-Revision-Date: 2026-12-30 00:01+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -222,7 +222,7 @@ msgstr ""
 #: app/kiten.cpp:133 radselect/main.cpp:24
 #, kde-format
 msgid "Radical Selector"
-msgstr "Kök (Radikal) Seçici"
+msgstr "Kök (Radikal) Seçicisi"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, KanjiBrowserView)
 #: app/kiten.cpp:138 kanjibrowser/kanjibrowserview.ui:26
@@ -298,7 +298,7 @@ msgstr "Sonuç bulunamadı"
 #: app/kiten.kcfg:10
 #, kde-format
 msgid "List of dictionary Types, used internally, do not touch"
-msgstr "Sözlük Türleri listesi, dahilen kullanılmaktadır, dokunmayınız"
+msgstr "Sözlük Türleri listesi, içsel olarak kullanılmaktadır, dokunmayınız"
 
 #. i18n: ectx: label, entry (edict__NAMES), group (dicts_edict)
 #: app/kiten.kcfg:25
@@ -575,7 +575,7 @@ msgstr "Başlangıcı Eşleştir"
 #: app/searchstringinput.cpp:36
 #, kde-format
 msgid "Match Ending"
-msgstr "Eşleşme Sonu"
+msgstr "Sonu Eşleştir"
 
 #: app/searchstringinput.cpp:37
 #, kde-format
