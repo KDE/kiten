@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: kdeedu-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:48+0000\n"
-"PO-Revision-Date: 2026-12-30 00:01+0300\n"
+"PO-Revision-Date: 2026-12-30 16:45+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -388,8 +388,8 @@ msgid ""
 "The user's last type of search, 0=Any, 1=Verb, 2=Noun, 3=Adjective, "
 "4=Adverb, 5=Prefix, 6=Suffix, 7=Expression"
 msgstr ""
-"Kullanıcının son arama türü; 0=Herhangi, 1=Eylem, 2=Ad, 3=Önadlar, "
-"4=Belirteç, 5=Önek, 6=Sonek, 7=İfade"
+"Kullanıcının son arama türü; 0=Herhangi, 1=Eylem, 2=Ad, 3=Ön adlar, "
+"4=Belirteç, 5=Ön ek, 6=Son ek, 7=İfade"
 
 #. i18n: ectx: label, entry, group (app)
 #: app/kiten.kcfg:101
@@ -605,7 +605,7 @@ msgstr "Ad"
 #: app/searchstringinput.cpp:44
 #, kde-format
 msgid "Adjective"
-msgstr "Önad"
+msgstr "Ön ad"
 
 #: app/searchstringinput.cpp:45
 #, kde-format
@@ -615,12 +615,12 @@ msgstr "Belirteç"
 #: app/searchstringinput.cpp:46
 #, kde-format
 msgid "Prefix"
-msgstr "Önek"
+msgstr "Ön ek"
 
 #: app/searchstringinput.cpp:47
 #, kde-format
 msgid "Suffix"
-msgstr "Sonek"
+msgstr "Son ek"
 
 #: app/searchstringinput.cpp:48
 #, kde-format
